@@ -8,16 +8,18 @@
 
 **Owner:** Pablo Martinez
 **Applies to:** C172S VFR
-**Revision:** 0.1  
-**Last updated:** 2026-08-02  
+**Build:** 3  
+**Last updated:** 2026-12-01  
 **Source of Truth:** [C172S POH § 4-16](https://www.befa.org/wp-content/uploads/2019/12/POH-Cessna-172S.pdf)
 
 ---
 
 ## Canon Checklist
 - [ ] **Power** - **2100 - 2700 RPM**
+
 > [!IMPORTANT]
 > No more than 75% sustained power is recommended for cruise
+
 - [ ] Elevator **Trim** - **Adjust**/ Trim the aircraft
 - [ ] **Mixture** - **LEAN** for altitude
 
