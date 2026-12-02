@@ -78,9 +78,10 @@ checklists:
     revision: 3
     group: Planning
   - id: "000005"
-    title: Pre-Drive
-    procedure: pre-drive
-    category: normal
+    title: "Pre-Drive"
+    procedure: "pre-drive"
+    category: "normal"
+    group: "Pre-Flight"
     aircraft_models:
       - "*"
     flight_rules:
@@ -92,8 +93,7 @@ checklists:
     pilot: null
     description: null
     sequence: 50
-    revision: 3
-    group: Pre-Flight
+    revision: 5
   - id: "000006"
     title: "Cruise"
     procedure: "cruise"
