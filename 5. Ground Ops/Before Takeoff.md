@@ -1,13 +1,13 @@
 # Before Takeoff
 
-
 **Owner:** Pablo Martinez
 **Applies to:** C172S, VFR, IFR
-**Revision:** 1.0
-**Last updated:** 2026-11-15
+**Build:** 5
+**Last updated:** 2026-12-01
 **Source of truth:** [C172S POH § 4](https://www.befa.org/wp-content/uploads/2019/12/POH-Cessna-172S.pdf)
 
 ---
+
 - [ ] Parking Brake -- SET
 - [ ] Passenger Seat Backs -- MOST UPRIGHT POSITION
 - [ ] Seats and Seat Belts -- CHECK SECURE
@@ -34,10 +34,10 @@
 - [ ] Brakes -- RELEASE
 
 ## Emergency Brief
+
 - [ ] Brief: [Engine failure during takeoff roll](flitechek:brief/engine-failure-during-takeoff-roll)
 - [ ] Brief: [Engine failure immediately after takeoff](flitechek:brief/engine-failure-immediately-after-takeoff)
 - [ ] Brief: [Engine failure during flight](flitechek:brief/engine-failure-during-flight)
-- [ ] Brief: [Fire during start on ground](flitechek:brief/fire-during-start-on-ground)
 - [ ] Brief: [Engine fire in flight](flitechek:brief/engine-fire-in-flight)
 
 <!-- flitechek-id: 000018 -->

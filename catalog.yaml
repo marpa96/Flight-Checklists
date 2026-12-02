@@ -216,11 +216,12 @@ checklists:
     revision: 2
     group: Pre-Flight
   - id: "000014"
-    title: Before Starting Engine
-    procedure: before-starting-engine
-    category: normal
+    title: "Before Starting Engine"
+    procedure: "before-starting-engine"
+    category: "normal"
+    group: "Ground Ops"
     aircraft_models:
-      - C172*
+      - "C172*"
     flight_rules:
       - VFR
     tail_numbers:
@@ -230,8 +231,7 @@ checklists:
     pilot: null
     description: "Applicability follows the source Markdown: C172*, VFR."
     sequence: 180
-    revision: 2
-    group: Ground Ops
+    revision: 3
   - id: "000015"
     title: Starting Engine (With Battery)
     procedure: starting-engine-with-battery-
@@ -314,7 +314,7 @@ checklists:
     pilot: null
     description: "Adapted for the C172S from the Cessna 172R POH Rev 7, Section 4, page 4-15; airspeeds updated and verified by owner."
     sequence: 198
-    revision: 2
+    revision: 5
   - id: "000019"
     title: "Normal Takeoff"
     procedure: "normal-takeoff"
