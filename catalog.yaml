@@ -21,9 +21,10 @@ checklists:
     revision: 3
     group: Planning
   - id: "000002"
-    title: Day Before
-    procedure: day-before
-    category: normal
+    title: "Day Before"
+    procedure: "day-before"
+    category: "normal"
+    group: "Planning"
     aircraft_models:
       - C172R
       - C172S
@@ -34,12 +35,9 @@ checklists:
     airfields:
       - "*"
     pilot: null
-    description:
-      Source specifies ASEL. Initially scoped to the two named aircraft
-      in this library; add other applicable models after review.
+    description: "Source specifies ASEL. Initially scoped to the two named aircraft in this library; add other applicable models after review."
     sequence: 20
-    revision: 3
-    group: Planning
+    revision: 5
   - id: "000003"
     title: Day of
     procedure: day-of
@@ -429,7 +427,7 @@ checklists:
     category: "normal"
     group: "Post-Flight"
     aircraft_models:
-      - C172S
+      - "C172*"
     flight_rules:
       - VFR
       - IFR
@@ -440,14 +438,14 @@ checklists:
     pilot: null
     description: "Adapted for the C172S from the Cessna 172R POH Rev 7, Section 4, page 4-17; airspeeds updated and verified by owner."
     sequence: 300
-    revision: 2
+    revision: 4
   - id: "000026"
     title: "Securing Airplane"
     procedure: "securing-airplane"
     category: "normal"
     group: "Post-Flight"
     aircraft_models:
-      - C172S
+      - "C172*"
     flight_rules:
       - VFR
       - IFR
@@ -458,7 +456,7 @@ checklists:
     pilot: null
     description: "Adapted for the C172S from the Cessna 172R POH Rev 7, Section 4, page 4-17; airspeeds updated and verified by owner."
     sequence: 310
-    revision: 2
+    revision: 4
   - id: "000027"
     title: "Engine Failure During Takeoff Roll"
     procedure: "engine-failure-during-takeoff-roll"
