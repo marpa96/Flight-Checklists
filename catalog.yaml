@@ -95,11 +95,12 @@ checklists:
     revision: 3
     group: Pre-Flight
   - id: "000006"
-    title: Cruise
-    procedure: cruise
-    category: normal
+    title: "Cruise"
+    procedure: "cruise"
+    category: "normal"
+    group: "In-Flight"
     aircraft_models:
-      - C172S
+      - "C172*"
     flight_rules:
       - VFR
     tail_numbers:
@@ -109,15 +110,14 @@ checklists:
     pilot: null
     description: null
     sequence: 60
-    revision: 3
-    group: In-Flight
+    revision: 4
   - id: "000007"
-    title: In-Range
-    procedure: in-range
-    category: normal
+    title: "In-Range"
+    procedure: "in-range"
+    category: "normal"
+    group: "In-Flight"
     aircraft_models:
-      - C172R
-      - C172S
+      - "C172*"
     flight_rules:
       - VFR
     tail_numbers:
@@ -125,18 +125,16 @@ checklists:
     airfields:
       - "*"
     pilot: null
-    description:
-      Source specifies ASEL. Initially scoped to the two named aircraft
-      in this library; add other applicable models after review.
+    description: "Source specifies ASEL. Initially scoped to the two named aircraft in this library; add other applicable models after review."
     sequence: 70
-    revision: 2
-    group: In-Flight
+    revision: 3
   - id: "000008"
-    title: Descent
-    procedure: descent
-    category: normal
+    title: "Descent"
+    procedure: "descent"
+    category: "normal"
+    group: "In-Flight"
     aircraft_models:
-      - C172S
+      - "C172*"
     flight_rules:
       - VFR
     tail_numbers:
@@ -146,14 +144,14 @@ checklists:
     pilot: null
     description: null
     sequence: 80
-    revision: 2
-    group: In-Flight
+    revision: 3
   - id: "000009"
-    title: Before Landing
-    procedure: before-landing
-    category: normal
+    title: "Before Landing"
+    procedure: "before-landing"
+    category: "normal"
+    group: "In-Flight"
     aircraft_models:
-      - C172S
+      - "C172*"
     flight_rules:
       - VFR
     tail_numbers:
@@ -161,12 +159,9 @@ checklists:
     airfields:
       - "*"
     pilot: null
-    description:
-      Scoped to C172S from the cited C172S source and aircraft-specific
-      configuration items; not all ASEL aircraft.
+    description: "Scoped to C172S from the cited C172S source and aircraft-specific configuration items; not all ASEL aircraft."
     sequence: 90
-    revision: 2
-    group: In-Flight
+    revision: 3
   - id: "000010"
     title: Lost Comms
     procedure: lost-comms
@@ -326,7 +321,7 @@ checklists:
     category: "normal"
     group: "In-Flight"
     aircraft_models:
-      - C172S
+      - "C172*"
     flight_rules:
       - VFR
       - IFR
@@ -337,14 +332,14 @@ checklists:
     pilot: null
     description: "Adapted for the C172S from the Cessna 172R POH Rev 7, Section 4, page 4-15; airspeeds updated and verified by owner."
     sequence: 52
-    revision: 2
+    revision: 4
   - id: "000020"
     title: "Short Field Takeoff"
     procedure: "short-field-takeoff"
     category: "normal"
     group: "In-Flight"
     aircraft_models:
-      - C172S
+      - "C172*"
     flight_rules:
       - VFR
       - IFR
@@ -355,14 +350,14 @@ checklists:
     pilot: null
     description: "Adapted for the C172S from the Cessna 172R POH Rev 7, Section 4, page 4-16; airspeeds updated and verified by owner."
     sequence: 54
-    revision: 2
+    revision: 4
   - id: "000021"
     title: "Enroute Climb"
     procedure: "enroute-climb"
     category: "normal"
     group: "In-Flight"
     aircraft_models:
-      - C172S
+      - "C172*"
     flight_rules:
       - VFR
       - IFR
@@ -373,14 +368,14 @@ checklists:
     pilot: null
     description: "Adapted for the C172S from the Cessna 172R POH Rev 7, Section 4, page 4-16; airspeeds updated and verified by owner."
     sequence: 56
-    revision: 2
+    revision: 4
   - id: "000022"
     title: "Normal Landing"
     procedure: "normal-landing"
     category: "normal"
     group: "In-Flight"
     aircraft_models:
-      - C172S
+      - "C172*"
     flight_rules:
       - VFR
       - IFR
@@ -391,14 +386,14 @@ checklists:
     pilot: null
     description: "Adapted for the C172S from the Cessna 172R POH Rev 7, Section 4, page 4-17; airspeeds updated and verified by owner."
     sequence: 92
-    revision: 2
+    revision: 4
   - id: "000023"
     title: "Short Field Landing"
     procedure: "short-field-landing"
     category: "normal"
     group: "In-Flight"
     aircraft_models:
-      - C172S
+      - "C172*"
     flight_rules:
       - VFR
       - IFR
@@ -409,14 +404,14 @@ checklists:
     pilot: null
     description: "Adapted for the C172S from the Cessna 172R POH Rev 7, Section 4, page 4-17; airspeeds updated and verified by owner."
     sequence: 94
-    revision: 2
+    revision: 4
   - id: "000024"
     title: "Balked Landing"
     procedure: "balked-landing"
     category: "normal"
     group: "In-Flight"
     aircraft_models:
-      - C172S
+      - "C172*"
     flight_rules:
       - VFR
       - IFR
@@ -427,7 +422,7 @@ checklists:
     pilot: null
     description: "Adapted for the C172S from the Cessna 172R POH Rev 7, Section 4, page 4-17; airspeeds updated and verified by owner."
     sequence: 96
-    revision: 2
+    revision: 4
   - id: "000025"
     title: "After Landing"
     procedure: "after-landing"
@@ -481,14 +476,14 @@ checklists:
     pilot: null
     description: "UNVERIFIED. Condensed from Cessna 172S POH, Section 3, page 3-4. Verify against the C172S POH."
     sequence: 120
-    revision: 2
+    revision: 3
   - id: "000028"
     title: "Engine Failure Immediately After Takeoff"
     procedure: "engine-failure-immediately-after-takeoff"
     category: "emergency"
     group: "Emergency"
     aircraft_models:
-      - C172S
+      - "C172*"
     flight_rules:
       - VFR
       - IFR
@@ -499,14 +494,14 @@ checklists:
     pilot: null
     description: "UNVERIFIED. Condensed from Cessna 172S POH, Section 3, page 3-4. Verify against the C172S POH."
     sequence: 130
-    revision: 2
+    revision: 3
   - id: "000029"
     title: "Engine Failure During Flight (Restart)"
     procedure: "engine-failure-during-flight"
     category: "emergency"
     group: "Emergency"
     aircraft_models:
-      - C172S
+      - "C172*"
     flight_rules:
       - VFR
       - IFR
@@ -517,14 +512,14 @@ checklists:
     pilot: null
     description: "UNVERIFIED. Condensed from Cessna 172S POH, Section 3, page 3-5. Verify against the C172S POH."
     sequence: 140
-    revision: 2
+    revision: 3
   - id: "000030"
     title: "Fire During Start On Ground"
     procedure: "fire-during-start-on-ground"
     category: "emergency"
     group: "Emergency"
     aircraft_models:
-      - C172S
+      - "C172*"
     flight_rules:
       - VFR
       - IFR
@@ -535,14 +530,14 @@ checklists:
     pilot: null
     description: "UNVERIFIED. Condensed from Cessna 172S POH, Section 3, page 3-7. Verify against the C172S POH."
     sequence: 150
-    revision: 2
+    revision: 3
   - id: "000031"
     title: "Engine Fire In Flight"
     procedure: "engine-fire-in-flight"
     category: "emergency"
     group: "Emergency"
     aircraft_models:
-      - C172S
+      - "C172*"
     flight_rules:
       - VFR
       - IFR
@@ -553,4 +548,4 @@ checklists:
     pilot: null
     description: "UNVERIFIED. Condensed from Cessna 172S POH, Section 3, page 3-7. Verify against the C172S POH."
     sequence: 160
-    revision: 2
+    revision: 3

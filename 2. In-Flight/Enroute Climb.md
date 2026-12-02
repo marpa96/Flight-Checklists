@@ -1,9 +1,9 @@
 # Enroute Climb
 
 **Owner:** Pablo Martinez
-**Applies to:** C172S, VFR, IFR
-**Revision:** 1.0
-**Last updated:** 2026-11-15
+**Applies to:** C172*, VFR, IFR
+**Build:** 4
+**Last updated:** 2026-12-01
 **Source of truth:** [C172S POH § 4](https://www.befa.org/wp-content/uploads/2019/12/POH-Cessna-172S.pdf)
 
 ---

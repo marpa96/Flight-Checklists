@@ -7,9 +7,9 @@
 > Standard In-Range is able to obtain destination ATIS[^1]
 
 **Owner:** Pablo Martinez
-**Applies to:** ASEL VFR
-**Revision:** 0.1  
-**Last updated:** 2026-08-02  
+**Applies to:** C172*, VFR
+**Build:** 3  
+**Last updated:** 2026-12-01  
 **Source of Truth:** [C172S POH § 4-16](https://www.befa.org/wp-content/uploads/2019/12/POH-Cessna-172S.pdf)
 
 ---

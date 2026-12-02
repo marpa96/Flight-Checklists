@@ -9,9 +9,9 @@
 [^1]:The range of ATIS capture may vary from 20 NM to 60 NM.
 
 **Owner:** Pablo Martinez 
-**Applies to:** ASEL VFR
-**Revision:** 0.2  
-**Last updated:** 2026-08-02
+**Applies to:** C172*, VFR
+**Build:** 3  
+**Last updated:** 2026-12-01
 
 ---
 

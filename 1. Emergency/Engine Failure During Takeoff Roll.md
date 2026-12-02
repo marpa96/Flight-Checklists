@@ -13,8 +13,8 @@ ___________________________________________
 - [ ] Master Switch -- OFF
 
 **Owner:** Pablo Martinez
-**Applies to:** C172S, VFR, IFR
-**Build:** 2 (unverified)
+**Applies to:** C172*, VFR, IFR
+**Build:** 3 (unverified)
 **Last updated:** 2026-12-01
 **Source of truth:** [C172S POH § 3, p. 3-4](https://www.befa.org/wp-content/uploads/2019/12/POH-Cessna-172S.pdf)
 
