@@ -13,6 +13,7 @@ flows:
       - pre-flight-inspection
       - before-starting-engine
       - [starting-engine-with-battery-, starting-engine-with-external-power]
+      - hfa-secondary-checklist
       - before-takeoff
       - [normal-takeoff, short-field-takeoff]
       - enroute-climb

@@ -2,7 +2,7 @@
 
 **Owner:** Pablo Martinez
 **Applies to:** C172S, VFR, IFR
-**Build:** 5
+**Build:** 6
 **Last updated:** 2026-12-01
 **Source of truth:** [C172S POH § 4](https://www.befa.org/wp-content/uploads/2019/12/POH-Cessna-172S.pdf)
 
@@ -39,5 +39,6 @@
 - [ ] Brief: [Engine failure immediately after takeoff](flitechek:brief/engine-failure-immediately-after-takeoff)
 - [ ] Brief: [Engine failure during flight](flitechek:brief/engine-failure-during-flight)
 - [ ] Brief: [Engine fire in flight](flitechek:brief/engine-fire-in-flight)
+- [ ] Brief: [Departure Briefing](flitechek:brief/departure-briefing)
 
 <!-- flitechek-id: 000018 -->

@@ -314,7 +314,7 @@ checklists:
     pilot: null
     description: "Adapted for the C172S from the Cessna 172R POH Rev 7, Section 4, page 4-15; airspeeds updated and verified by owner."
     sequence: 198
-    revision: 5
+    revision: 6
   - id: "000019"
     title: "Normal Takeoff"
     procedure: "normal-takeoff"
@@ -549,3 +549,37 @@ checklists:
     description: "UNVERIFIED. Condensed from Cessna 172S POH, Section 3, page 3-7. Verify against the C172S POH."
     sequence: 160
     revision: 3
+  - id: "000032"
+    title: "HFA Secondary Checklist"
+    procedure: "hfa-secondary-checklist"
+    category: "normal"
+    group: "Ground Ops"
+    aircraft_models:
+      - "C172*"
+    flight_rules:
+      - VFR
+    tail_numbers:
+      - "*"
+    airfields:
+      - "*"
+    pilot: null
+    description: null
+    sequence: null
+    revision: 1
+  - id: "000033"
+    title: "Departure Briefing"
+    procedure: "departure-briefing"
+    category: "normal"
+    group: "Ground Ops"
+    aircraft_models:
+      - "*"
+    flight_rules:
+      - "*"
+    tail_numbers:
+      - "*"
+    airfields:
+      - "*"
+    pilot: null
+    description: null
+    sequence: null
+    revision: 2
