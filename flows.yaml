@@ -24,3 +24,8 @@ flows:
       - [normal-landing, short-field-landing]
       - [after-landing, balked-landing]
       - securing-airplane
+  - id: new-flow
+    title: "Soft Field Operations"
+    steps:
+      - day-before
+      - day-of

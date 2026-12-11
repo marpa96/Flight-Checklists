@@ -161,9 +161,10 @@ checklists:
     sequence: 90
     revision: 3
   - id: "000010"
-    title: Lost Comms
-    procedure: lost-comms
-    category: emergency
+    title: "Lost Comms"
+    procedure: "lost-comms"
+    category: "emergency"
+    group: "Emergency"
     aircraft_models:
       - "*"
     flight_rules:
@@ -175,8 +176,7 @@ checklists:
     pilot: null
     description: null
     sequence: 100
-    revision: 3
-    group: Emergency
+    revision: 5
   - id: "000012"
     title: Pre-Flight Inspection
     procedure: pre-flight-inspection
@@ -581,3 +581,20 @@ checklists:
     description: null
     sequence: null
     revision: 2
+  - id: "000034"
+    title: "Lost Comms"
+    procedure: "lost-comms"
+    category: "emergency"
+    group: "Emergency"
+    aircraft_models:
+      - "*"
+    flight_rules:
+      - VFR
+    tail_numbers:
+      - "*"
+    airfields:
+      - "*"
+    pilot: null
+    description: "Lost Comms Checklist for VFR flights"
+    sequence: null
+    revision: 1
