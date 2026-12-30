@@ -29,3 +29,23 @@ flows:
     steps:
       - day-before
       - day-of
+  - id: new-flow-2
+    title: "HFA Flight (IFR)"
+    steps:
+      - day-before
+      - day-of
+      - pre-drive
+      - pre-flight-inspection
+      - before-starting-engine
+      - [starting-engine-with-battery-, starting-engine-with-external-power]
+      - hfa-secondary-checklist
+      - before-takeoff
+      - departure-briefing
+      - [normal-takeoff, short-field-takeoff]
+      - enroute-climb
+      - cruise
+      - in-range
+      - approach-briefing
+      - descent
+      - before-landing
+      - [normal-landing, short-field-landing]

@@ -8,17 +8,17 @@
 
 **Owner:** Pablo Martinez
 **Applies to:** C172*, VFR
-**Build:** 3  
-**Last updated:** 2026-12-01
+**Build:** 5  
+**Last updated:** 2026-12-28
 **Source of truth:** [C172S POH](https://example.com)
 
 ---
 
 ## Documentation
 
-- [ ] **Tachometer** - Record/ Take Picture
-- [ ] **Hobbs Meter** - Record/ Take Picture
-- [ ] Preflight Inspection - COMPLETE
+- [ ] **Tachometer** -- Record/ Take Picture [tach_out](flitechek:value/tach_out?unit=hr)
+- [ ] **Hobbs Meter** -- Record/ Take Picture [hobbs_out](flitechek:value/hobbs_out?unit=hr)
+- [ ] Preflight Inspection -- COMPLETE
 - [ ] Brief: [Fire During Start On Ground](flitechek:brief/fire-during-start-on-ground)
 
 ## Passenger Briefing

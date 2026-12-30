@@ -2,7 +2,7 @@
 
 **Owner:** Pablo Martinez 
 **Applies to:** Any aircraft, IFR
-**Build:** 5  
+**Build:** 6  
 **Last updated:** 2026-12-11  
 **Source of truth:** [Document title](https://example.com)
 
@@ -114,12 +114,93 @@
 > An expected higher altitude associated with a specified time or fix becomes applicable upon reaching that time or fix, provided the failure occurred beforehand. An expected lower altitude does not independently authorize descent.
 
 Fly **highest of**:
+- Minimum IFR Altitude (MEA/MOCA)
 - Assigned Altitude
 - Altitude ATC Advised you to expect
-- MEA/MOCA
 
 - [ ] Applicable altitude -- DETERMINE
 - [ ] Altitude -- ESTABLISH
 - [ ] Subsequent route-segment altitudes -- REVIEW
+
+### Clearance Limit
+
+- [ ] Clearance limit -- IDENTIFY
+- [ ] Expect Further Clearance (EFC) time -- DETERMINE, if received
+- [ ] Estimated Time of Arrival (ETA) -- CALCULATE using filed or ATC-amended ETE
+- [ ] Determine whether clearance limit is a fix from which an approach begins
+
+| Clearance Limit | EFC Received | No EFC Received |
+|:---|:---|:---|
+| Fix from which an approach begins | Commence descent/approach as close as possible to EFC | Commence descent/approach as close as possible to ETA |
+| Fix from which an approach does NOT begin | Depart clearance limit at EFC | Depart clearance limit upon arrival |
+
+**If clearance limit is NOT a fix from which an approach begins:**
+
+- [ ] Clearance limit -- DEPART at applicable time
+- [ ] Proceed to a fix from which an approach begins
+- [ ] Descent/Approach -- COMMENCE as close as possible to calculated ETA
+
+> [!IMPORTANT]
+> ETA is calculated using the estimated time en route filed or amended with ATC.
+
+### Approach and Landing
+
+- [ ] ATIS / AWOS / ASOS -- OBTAIN, if available
+- [ ] Instrument approach -- SELECT
+- [ ] Approach chart -- REVIEW / BRIEF
+- [ ] Navigation equipment -- CONFIGURE / VERIFY
+- [ ] Approach timing -- VERIFY
+- [ ] Landing intentions -- TRANSMIT BLIND
+- [ ] Instrument approach -- EXECUTE
+- [ ] Required visual references and landing requirements -- VERIFY
+- [ ] Landing or missed approach -- EXECUTE AS APPROPRIATE
+
+> [!IMPORTANT]
+> If VMC is encountered at ANY point during IFR lost communications operations, continue under VFR and land as soon as practicable.
+
+---
+
+## After Landing
+
+- [ ] Runway -- CLEAR SAFELY
+- [ ] Ground light-gun signals -- MONITOR, if applicable
+- [ ] ATC -- NOTIFY as soon as practicable
+- [ ] Flight plan -- CONFIRM CLOSED / CANCEL AS APPLICABLE
+- [ ] Equipment malfunction -- REPORT
+
+---
+**END OF CHECKLIST**
+
+## Reference -- ATC Light-Gun Signals
+
+| Signal | In Flight | On Ground |
+|:---|:---|:---|
+| 🟢 Steady Green | Cleared to land | Cleared for takeoff |
+| 🟢 Flashing Green | Return for landing | Cleared to taxi |
+| 🔴 Steady Red | Give way to other aircraft and continue circling | STOP |
+| 🔴 Flashing Red | Airport unsafe -- DO NOT LAND | Taxi clear of runway in use |
+| ⚪ Flashing White | Not applicable | Return to starting point on airport |
+| 🔴🟢 Alternating Red/Green | Exercise extreme caution | Exercise extreme caution |
+
+### Acknowledgment of Light-Gun Signals
+
+| Aircraft Status | Day | Night |
+|:---|:---|:---|
+| In Flight | Rock wings, when safe | Flash landing or navigation lights |
+| On Ground | Move ailerons or rudder | Flash landing or navigation lights |
+
+---
+
+## Governing Documents (Source of Truth):
+
+- [14 CFR §91.185 -- IFR Operations: Two-Way Radio Communications Failure](https://www.law.cornell.edu/cfr/text/14/91.185)
+- [14 CFR §91.129 -- Operations in Class D Airspace](https://www.law.cornell.edu/cfr/text/14/91.129)
+- [14 CFR §91.125 -- ATC Light Signals](https://www.law.cornell.edu/cfr/text/14/91.125)
+- [14 CFR §91.175 -- Takeoff and Landing Under IFR](https://www.law.cornell.edu/cfr/text/14/91.175)
+- [FAA AIM 6-4 -- Two-Way Radio Communications Failure](https://www.faa.gov/air_traffic/publications/aim_html/chap6_section_4.html)
+- [FAA AIM 4-2 -- Radio Communications](https://www.faa.gov/air_traffic/publications/aim_html/chap4_section_2.html)
+- Applicable Aircraft POH / AFM and Avionics Supplements
+
+---
 
 <!-- flitechek-id: 000010 -->

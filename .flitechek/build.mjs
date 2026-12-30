@@ -10,6 +10,8 @@ const documents=candidates.filter(d=>checklistIDs(d.markdown).length);
 const pkg={format:'flitechek-library-v1',catalog:fs.readFileSync(root+'/catalog.yaml','utf8'),documents};
 // Optional: the order checklists are flown in (validated against the catalog's procedures).
 if(fs.existsSync(root+'/flows.yaml'))pkg.flows=fs.readFileSync(root+'/flows.yaml','utf8');
+// Optional: debriefs/<flow id>.js, the JavaScript shown at the end of a flow.
+if(fs.existsSync(root+'/debriefs'))pkg.debriefs=Object.fromEntries(fs.readdirSync(root+'/debriefs').filter(f=>/^[a-z0-9-]+\.js$/.test(f)).map(f=>[f.slice(0,-3),fs.readFileSync(root+'/debriefs/'+f,'utf8')]));
 pkg.folders=fs.readdirSync(root,{withFileTypes:true}).filter(d=>d.isDirectory()&&/^\d+\.\s+/.test(d.name)).map(d=>d.name.replace(/^\d+\.\s+/,''));
 if(process.env.GITHUB_SHA)pkg.source_commit=process.env.GITHUB_SHA;
 const items=validatePackage(pkg);

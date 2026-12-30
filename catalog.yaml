@@ -125,7 +125,7 @@ checklists:
     pilot: null
     description: "Source specifies ASEL. Initially scoped to the two named aircraft in this library; add other applicable models after review."
     sequence: 70
-    revision: 3
+    revision: 4
   - id: "000008"
     title: "Descent"
     procedure: "descent"
@@ -176,7 +176,7 @@ checklists:
     pilot: null
     description: null
     sequence: 100
-    revision: 5
+    revision: 6
   - id: "000012"
     title: Pre-Flight Inspection
     procedure: pre-flight-inspection
@@ -229,7 +229,7 @@ checklists:
     pilot: null
     description: "Applicability follows the source Markdown: C172*, VFR."
     sequence: 180
-    revision: 3
+    revision: 5
   - id: "000015"
     title: Starting Engine (With Battery)
     procedure: starting-engine-with-battery-
@@ -366,7 +366,7 @@ checklists:
     pilot: null
     description: "Adapted for the C172S from the Cessna 172R POH Rev 7, Section 4, page 4-16; airspeeds updated and verified by owner."
     sequence: 56
-    revision: 4
+    revision: 5
   - id: "000022"
     title: "Normal Landing"
     procedure: "normal-landing"
@@ -456,7 +456,7 @@ checklists:
     pilot: null
     description: "Adapted for the C172S from the Cessna 172R POH Rev 7, Section 4, page 4-17; airspeeds updated and verified by owner."
     sequence: 310
-    revision: 4
+    revision: 7
   - id: "000027"
     title: "Engine Failure During Takeoff Roll"
     procedure: "engine-failure-during-takeoff-roll"
@@ -563,7 +563,7 @@ checklists:
     pilot: null
     description: null
     sequence: null
-    revision: 1
+    revision: 2
   - id: "000033"
     title: "Departure Briefing"
     procedure: "departure-briefing"
@@ -596,6 +596,23 @@ checklists:
       - "*"
     pilot: null
     description: "Lost Comms Checklist for VFR flights"
+    sequence: null
+    revision: 3
+  - id: "000035"
+    title: "Approach Briefing"
+    procedure: "approach-briefing"
+    category: "normal"
+    group: "In-Flight"
+    aircraft_models:
+      - "*"
+    flight_rules:
+      - IFR
+    tail_numbers:
+      - "*"
+    airfields:
+      - "*"
+    pilot: null
+    description: null
     sequence: null
     revision: 1
   - id: "000036"

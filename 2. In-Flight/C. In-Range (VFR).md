@@ -1,6 +1,6 @@
 # In-Range Checklist
 
->**Approx Completion Time**: 10 Mins
+> **Approx Completion Time**: 10 Mins
 > **Purpose:** Lighten the load on final landing and approach checklists
 
 > [!IMPORTANT]
@@ -10,8 +10,8 @@
 
 **Owner:** Pablo Martinez 
 **Applies to:** C172*, VFR
-**Build:** 3  
-**Last updated:** 2026-12-01
+**Build:** 4  
+**Last updated:** 2026-12-29
 
 ---
 
@@ -21,7 +21,7 @@
 
 - [ ] **Autopilot** — Set if possible
 
-#### Fuel Tanks
+### Fuel Tanks
 
 | Fuel Tank Type | Then take this action... | Condition |
 |---|---|:---:|
@@ -39,7 +39,7 @@
 - [ ] **Destination Tower/ CTAF** — Set on **ACTIVE COM1 (monitor)**
 - [ ] **Destination ATIS** — Set on  **ACTIVE COM2**
 - [ ] **Parachuting/ TFR/ Special Activities** — Check active times on Sectional
-  
+
 ### Weather
 
 > [!TIP]
@@ -61,7 +61,6 @@ ___
 
 ### Navigation
 
-- [ ] **Approach Briefing** — Complete
 - [ ] **Approach Plate** — Pulled Up
 - [ ] **Approach** — Load on VLOC/GPS
 
@@ -70,7 +69,6 @@ ___
 ---
 
 ## Revision History
-
 
 | Revision | Date | Author | Summary |
 |---|---|---|---|
