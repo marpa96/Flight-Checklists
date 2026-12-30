@@ -6,9 +6,9 @@
 
 **Owner:** Pablo Martinez 
 **Applies to:** C172R, VFR
-**Revision:** 0.1  
-**Last updated:** 2026-10-18  
-**Source of truth:** [C172S POH § 4-7](https://www.befa.org/wp-content/uploads/2019/12/POH-Cessna-172S.pdf)
+**Build:** 6  
+**Last updated:** 2026-12-29  
+**Source of truth:** [C172R POH § 4-7](https://kerrville.cap.gov/media/cms/Cessna_172R_POH_712F3D6CCB3C7.pdf)
 
 ---
 ## CABIN
@@ -55,9 +55,10 @@ released.
  - [ ] Fuel Quantity -- CHECK with stick and visually for desired level.
  - [ ] Fuel Filler Cap -- SECURE and VENT UNOBSTRUCTED.
  - [ ] Fuel Tank - SUMP
+ - [ ] Main Wheel Tire -- CHECK for proper inflation and general condition
 
  ### Leading Edge
- - [ ] Fuel Tank Vent Opening -- CHECK for blockage. I2
+ - [ ] Fuel Tank Vent Opening -- CHECK for blockage.
  - [ ] Stall Horn Opening -- CHECK for blockage.
    
  > [!TIP]
@@ -99,7 +100,7 @@ security.
  - [ ] Tread Depth - CHECK
 
 
- Fuel Tank - SUMP
+ - [ ] Fuel Tank - SUMP
  > [!Important]
  > **If water is observed**:
  >  - [ ] Gently rock wings

@@ -2,8 +2,8 @@
 
 **Owner:** Pablo Martinez
 **Applies to:** C172S, VFR, IFR
-**Build:** 6
-**Last updated:** 2026-12-01
+**Build:** 7
+**Last updated:** 2026-12-29
 **Source of truth:** [C172S POH § 4](https://www.befa.org/wp-content/uploads/2019/12/POH-Cessna-172S.pdf)
 
 ---
@@ -29,6 +29,7 @@
 - [ ] Radios and Avionics -- SET
 - [ ] NAV/GPS Switch (if installed) -- SET
 - [ ] Autopilot (if installed) -- OFF
+- [ ] Manual Electric Trim (if installed) -- CHECK
 - [ ] Elevator Trim -- SET for takeoff
 - [ ] Wing Flaps -- SET for takeoff (0° to 10°)
 - [ ] Brakes -- RELEASE

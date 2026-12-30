@@ -5,7 +5,7 @@ schema_version: 1
 flows:
   - id: normal-flight
     title: "HFA Flight"
-    aircraft_models: [C172R]
+    aircraft_models: [C172S]
     steps:
       - day-before
       - day-of
