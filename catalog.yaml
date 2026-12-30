@@ -792,4 +792,4 @@ checklists:
     pilot: null
     description: "Simulator Dependencies Launch for MSFS 2020"
     sequence: null
-    revision: 1
+    revision: 2
