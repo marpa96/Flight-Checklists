@@ -776,3 +776,20 @@ checklists:
     description: "UNVERIFIED. From the Cessna 172R POH Rev 7, Section 4, page 4-13 to 4-14. Verify against your airplane's POH."
     sequence: 195
     revision: 1
+  - id: "000045"
+    title: "MSFS 2020 Sim Dependencies"
+    procedure: "msfs-2020-sim-dependencies"
+    category: "normal"
+    group: "Pre-Flight"
+    aircraft_models:
+      - "*"
+    flight_rules:
+      - "*"
+    tail_numbers:
+      - "*"
+    airfields:
+      - "*"
+    pilot: null
+    description: "Simulator Dependencies Launch for MSFS 2020"
+    sequence: null
+    revision: 1

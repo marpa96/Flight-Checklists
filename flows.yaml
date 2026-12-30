@@ -49,3 +49,21 @@ flows:
       - descent
       - before-landing
       - [normal-landing, short-field-landing]
+  - id: new-flow-3
+    title: "Home Practice (IFR)"
+    flight_rules: [IFR]
+    steps:
+      - msfs-2020-sim-dependencies
+      - before-starting-engine
+      - [starting-engine-with-battery-, starting-engine-with-external-power]
+      - before-takeoff
+      - hfa-secondary-checklist
+      - departure-briefing
+      - [normal-takeoff, short-field-takeoff]
+      - enroute-climb
+      - cruise
+      - in-range
+      - approach-briefing
+      - descent
+      - before-landing
+      - [normal-landing, short-field-landing]
